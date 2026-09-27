@@ -6,7 +6,7 @@
 # string = "kunal"
 # if 'k' in string:
 #     print("u exist in the letters")
-
+print("kunall chaure")
 # for i in range(5):
 #     print(i)
 # for i in range(5):
